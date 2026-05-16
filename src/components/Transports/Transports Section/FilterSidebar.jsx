@@ -1,0 +1,194 @@
+export default function FilterSidebar({ filters, setFilters }) {
+  const handleCheck = (type, value) => {
+    const list = filters[type];
+    if (list.includes(value)) {
+      setFilters({ ...filters, [type]: list.filter((i) => i !== value) });
+    } else {
+      setFilters({ ...filters, [type]: [...list, value] });
+    }
+  };
+
+  return (
+    <section className="filters bg-black h-fit text-white p-4 rounded-2xl shadow space-y-8">
+      {/* Category */}
+      <div>
+        <h3 className="font-semibold mb-3 text-(--primary-color)">
+          Car Category
+        </h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        {["Convertable", "Coupe", "Crossover", "Muv", "SUV"].map(
+          (Category, index) => (
+            <label key={index} className="block mb-2">
+              <input
+                type="checkbox"
+                className="checkbox  w-5 h-5 bg-(--secondary-color) checked:border-(--primary-color2) checked:bg-(--primary-color2) checked:text-white"
+              />
+
+              {/* /////////////////////////////////////////////////////////// */}
+              {/* /////////////////////////////////////////////////////////// */}
+
+              <span className="ml-2 capitalize">{Category}</span>
+            </label>
+          ),
+        )}
+      </div>
+
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+
+      {/* Price */}
+      <div>
+        <h3 className="font-semibold mb-3 text-(--primary-color)">Car Price</h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <p>$ {filters.price}</p>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <input
+          type="range"
+          min="100"
+          max="5000"
+          value={filters.price}
+          onChange={(e) => setFilters({ ...filters, price: +e.target.value })}
+          className="w-full accent-(--primary-color2)"
+        />
+      </div>
+
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+
+      {/* Car Condition */}
+      <div>
+        <h3 className="font-semibold mb-3 text-(--primary-color)">
+          Car Condition
+        </h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        {["All", "New", "Used"].map((Condition, index) => (
+          <label key={index} className="block mb-2">
+            <input
+              type="checkbox"
+              className="checkbox  w-5 h-5 bg-(--secondary-color) checked:border-(--primary-color2) checked:bg-(--primary-color2) checked:text-white"
+              onChange={() => handleCheck("duration", Condition)}
+            />
+            {/* /////////////////////////////////////////////////////////// */}
+            <span className="ml-2">{Condition}</span>
+          </label>
+        ))}
+      </div>
+
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+
+      {/* Listed By
+       */}
+      <div>
+        <h3 className="font-semibold mb-3 text-(--primary-color)">Listed By</h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        {["Dealer", "Individual", "Reseller"].map((l) => (
+          <label key={l} className="block mb-2">
+            <input
+              type="checkbox"
+              className="checkbox  w-5 h-5 bg-(--secondary-color) checked:border-(--primary-color2) checked:bg-(--primary-color2) checked:text-white"
+              onChange={() => handleCheck("language", l)}
+            />
+            <span className="ml-2 capitalize">{l}</span>
+          </label>
+        ))}
+      </div>
+
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+
+      {/* Fuel Type */}
+      <div className=" col-span-full">
+        <h3 className="font-semibold mb-3 text-(--primary-color)">Fuel Type</h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        {["Electric", "Diesel", "Hybrid", "Petrol"].map((Type, index) => (
+          <label key={index} className="block mb-2">
+            <input
+              type="checkbox"
+              className="checkbox  w-5 h-5 bg-(--secondary-color) checked:border-(--primary-color2) checked:bg-(--primary-color2) checked:text-white"
+              onChange={() => handleCheck("attractions", Type)}
+            />
+            <span className="ml-2 capitalize">{Type}</span>
+          </label>
+        ))}
+      </div>
+
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+
+      {/* Transmission */}
+      <div className=" col-span-full">
+        <h3 className="font-semibold mb-3 text-(--primary-color)">
+          Transmission
+        </h3>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        <div className="bg-white/50 h-0.5 w-full mb-3"></div>
+
+        {/* /////////////////////////////////////////////////////////// */}
+        {/* /////////////////////////////////////////////////////////// */}
+
+        {["Automatic", "Manual"].map((Transmission, index) => (
+          <label key={index} className="block mb-2">
+            <input
+              type="checkbox"
+              className="checkbox  w-5 h-5 bg-(--secondary-color) checked:border-(--primary-color2) checked:bg-(--primary-color2) checked:text-white"
+              onChange={() => handleCheck("attractions", Transmission)}
+            />
+            <span className="ml-2 capitalize">{Transmission}</span>
+          </label>
+        ))}
+      </div>
+    </section>
+  );
+}

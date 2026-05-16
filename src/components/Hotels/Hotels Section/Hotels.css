@@ -1,0 +1,20 @@
+@media screen and (max-width: 517px) {
+  .tours {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+  }
+}
+
+@media screen and (max-width: 421px) {
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: space-between;
+  }
+}

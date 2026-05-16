@@ -1,0 +1,252 @@
+[
+    {
+        "id": 21,
+        "image": "/public/Images/Tours1.jfif",
+        "title": "Boat Ride in logo di Braies",
+        "location": "South Tyrol, Italy",
+        "duration": "3 Days, 2 Nights",
+        "persons = X": "2 Person",
+        "price": 113,
+        "Rating": 4.9,
+        "reviews": 148,
+        "tag": "Featured"
+    },
+
+
+
+
+
+    {
+        "id": 22,
+        "title": "Train Journey through Ella",
+        "location": "Ella, Sri Lanka",
+        "duration": "3 Days, 2 Nights", 
+        "persons": "2 Person",
+        "price": 81,
+        "Rating": 4.8,
+        "reviews": 95,
+        "tag": "Featured",
+        "image": "/public/Images/Tours2.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 23,
+        "title": "Vernazza Coastal Village",
+        "location": "Cinque Terre, Italy",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 118,
+        "Rating": 4.9,
+        "reviews": 132,
+        "tag": "Featured",
+        "image": "/public/Images/Tours3.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 24,
+        "title": "Sunset With Horses",
+        "location": "Carpathian Mountains, Romania",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 87,
+        "Rating": 4.6,
+        "reviews": 76,
+        "tag": "Featured",
+        "image": "/public/Images/Tours4.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 25,
+        "title": "Montserrat Rocky Peaks",
+        "location": "Catalonia, Spain",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 102,
+        "Rating": 4.5,
+        "reviews": 83,
+        "tag": "Featured",
+        "image": "/public/Images/Tours5.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 26,
+        "title": "Explore Thailand by Boat",
+        "location": "Kho Sok, Thailand",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 89,
+        "Rating": 4.8,
+        "reviews": 102,
+        "tag": "Featured",
+        "image": "/public/Images/Tours6.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 27,
+        "title": "Hidden Beach Escape",
+        "location": "Lycia Coast, Turkey",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 120,
+        "Rating": 4.9,
+        "reviews": 54,
+        "tag": "Featured",
+        "image": "/public/Images/Tours7.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 28,
+        "title": "Retro Van RoadTrip",
+        "location": "Sahyadri Hills, India",
+        "duration": "2 Days, 1 Night",
+        "persons": "2 Person",
+        "price": 93,
+        "Rating": 4.5,
+        "reviews": 37,
+        "tag": "Featured",
+        "image": "/public/Images/Tours8.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 29,
+        "title": "Modern Cozy Living Room With Neutral Decor",
+        "location": "Thonglor, Bangkok",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 250,
+        "Rating": 3.7,
+        "reviews": 10,
+        "tag": "Featured",
+        "image": "/public/Images/Tours9.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 30,
+        "title": "Elegant Dining Space With Ambient Lighting",
+        "location": "Sathorn, Bangkok",
+        "duration": "4 Days, 3 Nights",
+        "persons": "1 Person",
+        "price": 100,
+        "Rating": 2,
+        "reviews": 12,
+        "tag": "Featured",
+        "image": "/public/Images/Tours10.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 31,
+        "title": "Spacious Minimalist Bedroom Interior",
+        "location": "Ari, Bangkok",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 106,
+        "Rating": 4.7,
+        "reviews": 20,
+        "tag": "Featured",
+        "image": "/public/Images/Tours11.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 32,
+        "title": "Contemporary Kitchen With Marble Finishes",
+        "location": "Ekkanai, Bangkok",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 97,
+        "Rating": 4.7,
+        "reviews": 20,
+        "tag": "Featured",
+        "image": "/public/Images/Tours12.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 33,
+        "title": "Kayaking in the Rockies",
+        "location": "Moraine Lake, Canada",
+        "duration": "3 Days, 2 Nights",
+        "persons": "1 Person",
+        "price": 115,
+        "Rating": 4.8,
+        "reviews": 42,
+        "tag": "Featured",
+        "image": "/public/Images/Tours13.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 34,
+        "title": "Sunset Paddle Adventure",
+        "location": "Maui, Hawaii",
+        "duration": "1 Day",
+        "persons": "1 Person",
+        "price": 84,
+        "Rating": 4.9,
+        "reviews": 68,
+        "tag": "Featured",
+        "image": "/public/Images/Tours14.jfif"
+    },
+
+
+
+
+
+    {
+        "id": 35,
+        "title": "Stylish Home Office With Natural Light",
+        "location": "Silom, Bangkok",
+        "duration": "3 Days, 2 Nights",
+        "persons": "2 Person",
+        "price": 100,
+        "Rating": 4.7,
+        "reviews": 20,
+        "tag": "Featured",
+        "image": "/public/Images/Tours15.jfif"
+    }
+]

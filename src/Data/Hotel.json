@@ -1,0 +1,217 @@
+[
+    {
+        "id": 1,
+        "name": "Luxury Sea View Hotel",
+        "rating": 4.7,
+        "reviews": 122,
+        "price": 350,
+        "image": "/public/Images/Hotel1.jfif",
+        "featured": true,
+        "description": "A Luxury Sea-facing Hotel in the heart of Maldives. Includes all-day dining, free Wi-Fi, and water Activity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Swimming Pool" , "icon": "swimming"},
+            {"name": "Restaurant" , "icon": "restaurant"},
+            {"name": "Airport Shuttle" , "icon": "bus"},
+            {"name": "Spa & Wellness" , "icon": "Hear-pulse"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 2,
+        "name": "Mountain Escape Mesort",
+        "rating": 4.9,
+        "reviews": 87,
+        "price": 420,
+        "image": "/public/Images/Hotel2.jfif",
+        "featured": true,
+        "description": "Enjoy a peaceful in the Swiss Alps With breathtaking views, cozy chalets, and ski-in/ski-out access.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Ski Access" , "icon": "snow"},
+            {"name": "Restaurant" , "icon": "restaurant"},
+            {"name": "Fireplace" , "icon": "flame"},
+            {"name": "Hot Tub" , "icon": "water"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 3,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel3.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 4,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel4.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 5,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel5.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 6,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel6.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 7,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel7.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 8,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel8.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 9,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel9.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    },
+
+
+
+
+
+    {
+        "id": 10,
+        "name": "Orban City Hotel",
+        "rating": 4.5,
+        "reviews": 233,
+        "price": 280,
+        "image": "/public/Images/Hotel10.jfif",
+        "featured": false,
+        "description": "Located in the heart of NYC, perfect fer business travelers and tourists, with modern amenities and great cofnectivity.",
+        "facilities": [
+            {"name": "Free Wi-Fi" , "icon": "wifi"},
+            {"name": "Jum" , "icon": "dumbbell"},
+            {"name": "Bar" , "icon": "beer"},
+            {"name": "Conference" , "icon": "briefcase"},
+            {"name": "Room Service" , "icon": "bell"}
+        ]
+    }
+]
